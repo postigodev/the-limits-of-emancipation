@@ -4,7 +4,7 @@ An exploratory computational study of the representation and integration of anim
 
 ## Status
 
-Phase 0 — feasibility. No empirical conclusions have been reached. The venue sample and questions are provisional, and do not represent all socialist thought.
+Phase 0 — feasibility. The pilot snapshot has been harvested and inspected. Preliminary patterns remain exploratory; publisher coverage, content validation and the final feasibility decision are pending. The venue sample and questions are provisional, and do not represent all socialist thought.
 
 ## Research questions
 
@@ -56,9 +56,18 @@ Each run creates a new timestamped folder under data/raw/ containing:
 
 Only use snapshots marked complete, and review count mismatches or repeated IDs before analysis. A complete snapshot is not necessarily a complete publisher archive. The raw data and results remain excluded from Git. No topic classification or citation-network inference is performed yet. Do not redistribute abstracts or other third-party content without checking applicable rights.
 
+## Research protocol (v0.1 — draft)
+
+- [Research questions and hypotheses](protocol/research_questions.md)
+- [Corpus selection and provenance](protocol/corpus_selection.md)
+- [Content coding codebook](protocol/codebook.md)
+- [Analysis plan](protocol/analysis_plan.md)
+
+This protocol was drafted after pilot data inspection; it is not a preregistration. Review it before freezing the corpus or running the main analysis.
+
 ## Starting literature
 
 - Leese, E. A. (2026). The Political Left and the Overlooked Power of Veganism. https://doi.org/10.14453/asj.1641
 - Dickstein et al. Veganism as Left Praxis. https://doi.org/10.1080/10455752.2020.1837895
 
-The study tests descriptive claims; it does not assume that animal liberation is marginalized or infer intellectual motives from publication counts. A systematic literature review and a formal protocol are pending.
+The study tests descriptive claims; it does not assume that animal liberation is marginalized or infer intellectual motives from publication counts. A systematic literature review and approval of the draft protocol are pending.
