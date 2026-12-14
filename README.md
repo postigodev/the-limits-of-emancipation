@@ -33,6 +33,29 @@ Nonempty references are a proxy for indexed-reference availability, not complete
 
 API documentation: https://help.openalex.org/api/
 
+### Harvest individual records
+
+Place your API key in the repository root's ignored .env file:
+
+```dotenv
+OPENALEX_API_KEY=your_key_here
+```
+
+The harvester reads the process environment first, then a simple root .env, then prompts without echo. No dependencies beyond Python 3.10+.
+
+```sh
+python scripts/harvest_corpus.py
+```
+
+Each run creates a new timestamped folder under data/raw/ containing:
+
+- One JSONL file per journal: unmodified OpenAlex work objects.
+- articles.csv: article-type records with reconstructed abstracts, bibliographic fields and references.
+- coverage_by_journal.csv and coverage_by_year.csv: article-level coverage diagnostics.
+- manifest.json: counts, pagination checks, raw-file SHA-256 hashes, repeated identifiers and optional comparison with outputs/corpus_audit.json.
+
+Only use snapshots marked complete, and review count mismatches or repeated IDs before analysis. A complete snapshot is not necessarily a complete publisher archive. The raw data and results remain excluded from Git. No topic classification or citation-network inference is performed yet. Do not redistribute abstracts or other third-party content without checking applicable rights.
+
 ## Starting literature
 
 - Leese, E. A. (2026). The Political Left and the Overlooked Power of Veganism. https://doi.org/10.14453/asj.1641
